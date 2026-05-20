@@ -1,0 +1,115 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "created": "2026-05-20T03:39:35Z",
+    "creators": ["Tool: cargo-sbom-v0.10.0"]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://spdx.org/spdxdocs/sbom-test-18e65a10-5bcc-4ee1-981a-8e575ffb5d73",
+  "files": [
+    {
+      "SPDXID": "SPDXRef-File-sbomtest",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "2bd8463efe19651169b2de707f36a475f9dfd2e4"
+        }
+      ],
+      "fileName": "./Cargo.lock",
+      "fileTypes": ["SOURCE", "TEXT"]
+    },
+    {
+      "SPDXID": "SPDXRef-File-sbomtest",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "2bd8463efe19651169b2de707f36a475f9dfd2e4"
+        }
+      ],
+      "fileName": "./Cargo.lock",
+      "fileTypes": ["SOURCE", "TEXT"]
+    },
+    {
+      "SPDXID": "SPDXRef-File-sbomtest-two",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "2bd8463efe19651169b2de707f36a475f9dfd2e4"
+        }
+      ],
+      "fileName": "./Cargo.lock",
+      "fileTypes": ["SOURCE", "TEXT"]
+    }
+  ],
+  "name": "sbom-test",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-sbomtest-cli-0.1.0",
+      "downloadLocation": "NONE",
+      "licenseConcluded": "NOASSERTION",
+      "name": "sbomtest-cli",
+      "versionInfo": "0.1.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-libc-0.2.186",
+      "description": "Raw FFI bindings to platform libraries like libc.",
+      "downloadLocation": "registry+https://github.com/rust-lang/crates.io-index",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:cargo/libc@0.2.186",
+          "referenceType": "purl"
+        }
+      ],
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "name": "libc",
+      "versionInfo": "0.2.186"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-sbomtest-0.1.0",
+      "downloadLocation": "NONE",
+      "licenseConcluded": "NOASSERTION",
+      "name": "sbomtest",
+      "versionInfo": "0.1.0"
+    }
+  ],
+  "relationships": [
+    {
+      "relatedSpdxElement": "SPDXRef-Package-sbomtest-cli-0.1.0",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-File-sbomtest-two"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-sbomtest-two",
+      "relationshipType": "DESCRIBES",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-File-sbomtest",
+      "relationshipType": "DESCRIBES",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-libc-0.2.186",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-sbomtest-0.1.0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-sbomtest-0.1.0",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-File-sbomtest"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-sbomtest-0.1.0",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-sbomtest-cli-0.1.0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-sbomtest-cli-0.1.0",
+      "relationshipType": "GENERATED_FROM",
+      "spdxElementId": "SPDXRef-File-sbomtest"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

@@ -1,0 +1,15 @@
+[package]
+name = "sbomtest-cli"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "sbomtest"
+path = "src/main.rs"
+
+[[bin]]
+name = "sbomtest-two"
+path = "src/main-two.rs"
+
+[dependencies]
+sbomtest = { path = "../sbomtest/", version = "0.1.0" }

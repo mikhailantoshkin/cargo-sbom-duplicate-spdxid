@@ -1,0 +1,9 @@
+[workspace]
+members = ["sbomtest", "sbomtest-cli"]
+resolver = "3"
+
+package.edition = "2024"
+package.rust-version = "1.95"
+
+[workspace.dependencies]
+libc = "0.2"
